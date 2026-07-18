@@ -67,9 +67,9 @@ Research Intern at the Department of Science, Humanities & Mathematics, IIIT Nay
 ### 🌐 Let's Connect!
 
 I'm always open to collaborating on interesting projects or discussing new ideas. Feel free to reach out!
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sakshi-sonker723/)
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)]([https://linkedin.com/in/YOUR-LINKEDIN-HANDLE](https://www.linkedin.com/in/sakshi-sonker723/))
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sakshisonker18@gmail.com)
-[![LeetCode](https://img.shields.io/badge/-LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white)]([https://leetcode.com/YOUR-LEETCODE-HANDLE](https://leetcode.com/u/sakshi231/))
 
+[![LeetCode](https://img.shields.io/badge/-LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/sakshi231/)
 </div>
