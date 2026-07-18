@@ -6,7 +6,7 @@
 
 *Machine Learning | Data Analyst | NLP | Computer Vision | Dashboard Developer*
 
-Welcome to my GitHub profile! I'm a CS student building end-to-end data pipelines, ML models, and interactive dashboards. Currently doing ML research on semiconductor bandgap prediction, and always exploring new tools in Python, SQL, and data engineering.
+Welcome to my GitHub! I'm a Computer Science student passionate about data analytics, data engineering, machine learning, and software development. I enjoy building end-to-end data pipelines, scalable analytics platforms, and AI-powered applications, while exploring modern technologies in Python, SQL, and cloud-native data systems.
 
 </div>
 
