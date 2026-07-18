@@ -48,11 +48,7 @@ NLP-based transliteration system trained on 7,500–8,000 handwritten images fro
 
 ---
 
-### 🔬 Currently
 
-Research Intern at the Department of Science, Humanities & Mathematics, IIIT Naya Raipur — extending an Elsevier-published semiconductor bandgap prediction framework using Scikit-learn ML pipelines.
-
----
 
 ### 🏆 Achievements
 
